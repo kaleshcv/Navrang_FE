@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #f5f5f5;
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Material Design Colors */
+:root {
+  /* Primary Color Palette - Red */
+  --primary-color: #ff5757;
+  --primary-dark: #e63946;
+  --primary-light: #ffb3b3;
+  --primary-lighter: #ffd9d9;
+  
+  /* Secondary Colors - Jewel Tones */
+  --secondary-color: #7b2d8f;
+  --secondary-dark: #5a1f68;
+  --secondary-light: #a855b5;
+  
+  /* Accent Colors */
+  --accent-color: #d4476e;
+  --accent-light: #e89ab0;
+  
+  /* Status Colors */
+  --success-color: #27ae60;
+  --success-light: #52d87f;
+  --error-color: #e74c3c;
+  --error-light: #ec7063;
+  --warning-color: #f39c12;
+  --warning-light: #f5b041;
+  --info-color: #3498db;
+  --info-light: #5dade2;
+  
+  /* Neutral Colors */
+  --text-color: #212121;
+  --text-light: #666666;
+  --text-lighter: #999999;
+  --text-white: #ffffff;
+  --border-color: #e0e0e0;
+  --border-light: #f0f0f0;
+  --bg-color: #ffffff;
+  --bg-light: #f9f9f9;
+  --bg-lighter: #f5f5f5;
+  --bg-dark: #f0f0f0;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+  --shadow-lg: 0 8px 16px rgba(0,0,0,0.2);
+  --shadow-xl: 0 12px 24px rgba(0,0,0,0.25);
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #ff5757;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #000000;
+  color: white;
+}
+
+.btn-primary:disabled {
+  background-color: #ccc;
+  color: #777;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #ff5757;
+  border: 2px solid #ff5757;
+}
+
+.btn-secondary:hover {
+  background-color: #ff5757;
+  color: white;
+}
+
+.btn-secondary:disabled {
+  color: #ccc;
+  border-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.fs-16 {
+  font-size: 16px;
+}
+
+.fs-18 {
+  font-size: 18px;
+}
+
+.fs-20 {
+  font-size: 20px;
+}
+
+.fs-24 {
+  font-size: 24px;
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+.fw-600 {
+  font-weight: 600;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.p-20 {
+  padding: 20px;
+}
+
+.p-30 {
+  padding: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+}
